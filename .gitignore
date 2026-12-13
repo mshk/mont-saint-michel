@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/*.xml
+.env*/
+.tools/
+*.blend1
+.DS_Store
+__pycache__/
+*.pyc
+
+# Generated deliverables. Source data and runtime assets stay in Git.
+Mont-Saint-Michel.html
+Mont-Saint-Michel-project.zip
+Mont-Saint-Michel.blend
+/Lumiere-sur-la-baie*.mp3
+/Lumiere-sur-la-baie.wav

@@ -1,0 +1,25 @@
+{
+  "name": "la-traversee",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node tools/test.mjs 0 1 2 3 4 5 6 7 verify mobile",
+    "package": "npm run build && node tools/standalone.mjs",
+    "build:pages": "npm run build -- --base=./"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.2.6",
+    "@fontsource-variable/noto-serif-jp": "^5.2.6",
+    "@types/three": "^0.180.0",
+    "puppeteer-core": "^24.30.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0"
+  }
+}

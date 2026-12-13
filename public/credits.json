@@ -1,0 +1,18 @@
+{
+  "IGN": "BD TOPO, LiDAR HD, BD ORTHO / Licence Ouverte 2.0 / 2026-12-13 / https://data.geopf.fr",
+  "Poly Haven CC0": {
+    "clouds": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "ashlar": "https://polyhaven.com/a/granite_wall",
+    "paver": "https://polyhaven.com/a/rectangular_paving",
+    "cliff": "https://polyhaven.com/a/rock_face_03",
+    "sand": "https://polyhaven.com/a/damp_beach_sand_02",
+    "lime": "https://polyhaven.com/a/concrete_floor_02",
+    "granite": "https://polyhaven.com/a/medieval_wall_02",
+    "blocks": "https://polyhaven.com/a/medieval_blocks_06",
+    "street": "https://polyhaven.com/a/cobblestone_floor_08",
+    "slate": "https://polyhaven.com/a/roof_slates_02",
+    "timber": "https://polyhaven.com/a/medieval_wood",
+    "sky": "https://polyhaven.com/a/qwantani_late_afternoon_puresky",
+    "dusk": "https://polyhaven.com/a/qwantani_sunset_puresky"
+  }
+}
